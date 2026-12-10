@@ -1,19 +1,22 @@
 # Strategy
 
-The contest asks for a playbook that turns zero capital into $500 inside
-72 hours, so the entry is built as a single hour-by-hour timeline rather
-than general advice. Every block names a concrete action, a number, and
-a price, and the arithmetic is shown in the open: two closes at $97, two
-more at $149 after a price rise, plus one $99 monthly care plan, which
-adds up to $591 — clearing the $500 bar with margin instead of landing
-suspiciously close to it.
+The brief: turn $0 into $500 within 72 hours. My entry answers it as a
+single timeline, hour block by hour block, instead of a list of tips.
+Each block carries an action, a quantity, and a price, and the money is
+added up in the open — two sales at $97, two more at $149 once the
+price goes up, and one $99-a-month care plan on top — for $591 total.
+Overshooting the target on purpose: a plan that lands exactly on $500
+reads as reverse-engineered, while one that clears it with room reads
+as a plan that can survive a lost sale.
 
-The angle is "conversations are the whole funnel": no ads, no website,
-no logo, nothing built before the first sale. The offer is deliberately
-boring (inbox triage, review replies, quote follow-ups for local
-businesses) because dull, painful tasks are exactly what people pay to
-make go away. Free tools only, money lands before any spend, and proof
-(screenshots, testimonials, referrals) is harvested in the middle block
-so the second outreach round sells on evidence rather than promises.
-The closing rules line doubles as a filter: if a step needs money, a
-brand, or an audience, it does not belong in the 72 hours.
+The core bet is that outreach replaces infrastructure. Nothing gets
+built, branded, or advertised before the first dollar lands; the whole
+funnel is thirty conversations with local businesses about a dull task
+they already hate doing — inbox triage, review replies, quote
+follow-ups. Boring is the point: pain that is tedious rather than
+glamorous is what owners happily pay to offload. Delivery uses only
+free tools, proof is collected during the middle block (screenshots,
+testimonials, referrals), and the second outreach round runs on that
+proof. The final rules sentence is the discipline that keeps the plan
+honest — if a step costs money, needs a brand, or needs an audience,
+it does not belong in the 72 hours.
